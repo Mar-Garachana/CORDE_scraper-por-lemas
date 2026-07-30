@@ -20,7 +20,7 @@ La instalación de las dependencias (`pip install -r requirements.txt`) es la mi
 
 ## El Excel de variantes
 
-Un archivo con dos columnas, **Lema** y **Variante** (una fila por forma):
+Un archivo con dos columnas, **Lema** y **Variante** (una fila por forma); se ofrece modelo con el verbo `acertar`:
 
 | Lema | Variante |
 |--------|----------|
@@ -30,6 +30,8 @@ Un archivo con dos columnas, **Lema** y **Variante** (una fila por forma):
 | acertar | açertar |
 
 > El CORDE **distingue mayúsculas y ç**, por lo que cada variante es una búsqueda distinta; por eso conviene incluir todas las formas relevantes. La columna `Lema` sirve para agrupar después los resultados; si falta, se usa la propia variante como lema.
+>
+> El usuario puede aprovechar el archivo Excel que se proporciona y rellenarlo con sus datos. Debe quedar en la misma carpeta que el resto de archivos descargados.
 
 ---
 
