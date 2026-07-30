@@ -1,6 +1,6 @@
 # Búsqueda de variantes de un lema en el CORDE
 
-Herramienta de línea de comandos (CLI) para descargar del **CORDE** (Corpus Diacrónico del Español, creado por la Real Academia Española) los **párrafos** de **varias variantes ortográficas de un lema** de una sola vez, a partir de un Excel, y reunirlos en un único archivo.
+Herramienta de línea de comandos (CLI) para descargar del **CORDE** (_Corpus Diacrónico del Español_, creado por la Real Academia Española) los **párrafos** de **varias variantes ortográficas de un lema** de una sola vez, a partir de un Excel, y reunirlos en un único archivo.
 
 Es un complemento de [`corde_scraper.py`](https://github.com/Mar-Garachana/corde-scraper): reutiliza su motor y sirve para estudios de historia de la lengua, donde una misma palabra presenta formas distintas a lo largo del tiempo (por ejemplo *dejar*, *dexar*, *lexar*).
 
