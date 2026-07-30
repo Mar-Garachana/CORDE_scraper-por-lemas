@@ -57,7 +57,7 @@ Opciones:
 Una vez ejecutado, el script lee el Excel y va **variante por variante**. Por cada una:
 
 1. Abre la página del CORDE y **escribe la forma en el cajetín de consulta automáticamente**.
-2. Es tu turno: ajusta los filtros que quieras (autor, cronología, medio, etc.) y pulsa **Buscar**. El script se encarga del resto (no toques «Recuperar»). (Si no quieres añadir más filtros, pulsa directamente **Buscar**).
+2. Es tu turno: ajusta los filtros que quieras (autor, cronología, medio, etc.) y pulsa **Buscar**. El script se encarga del resto (no toques «Recuperar»). (Si no quieres añadir filtros, pulsa directamente **Buscar**).
 3. Detecta solo si la variante supera los 1000 casos (descarga por documentos, en tandas) o no (recuperación directa), y extrae los párrafos.
 4. Añade a cada fila dos columnas, **Lema** y **Variante**, y pasa a la siguiente forma.
 
