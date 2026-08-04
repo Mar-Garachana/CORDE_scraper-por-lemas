@@ -174,7 +174,7 @@ def recoger_parrafos(driver, max_docs, pausa):
     return recuperar_directo(driver)
 
 
-def main():
+def construir_parser():
     parser = argparse.ArgumentParser(
         description="Descarga párrafos del CORDE para varias variantes de un lema."
     )
@@ -186,6 +186,10 @@ def main():
         "-b", "--browser", default="firefox", type=str,
         choices=["chrome", "firefox", "edge"],
         help="Navegador: chrome, firefox o edge.",
+    )
+    parser.add_argument(
+        "-t", "--type", default="par", type=str, choices=["concord", "par"],
+        help="Tipo de resultado: 'concord' (concordancias) o 'par' (párrafos).",
     )
     parser.add_argument(
         "-f", "--format", default="excel", type=str, choices=["csv", "excel"],
@@ -210,6 +214,11 @@ def main():
     parser.add_argument(
         "-v", "--verbose", action="store_true", help="Información detallada.",
     )
+    return parser
+
+
+def main():
+    parser = construir_parser()
     args = parser.parse_args()
 
     logging.basicConfig(
@@ -272,7 +281,7 @@ def main():
             print(f"  Sin casos para '{variante}'; se omite.")
             continue
 
-        parrafos = recoger_segun_tamano(driver, "par", args.max_docs, args.pausa)
+        parrafos = recoger_segun_tamano(driver, args.type, args.max_docs, args.pausa)
         # Etiquetamos cada párrafo con su lema y su variante (columnas al principio).
         for p in parrafos:
             fila = {"Lema": lema, "Variante": variante}
